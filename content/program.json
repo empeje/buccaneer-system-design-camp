@@ -1,0 +1,195 @@
+{
+  "name": "Buccaneer System Design Camp",
+  "headline": [
+    "New year, new",
+    "system design skills."
+  ],
+  "tagline": "One repeatable method for system design interviews. Run the labs, practice with peers, finish with a capstone.",
+  "meta": [
+    "Registration opens January 2027",
+    "Starts February 2027",
+    "Online"
+  ],
+  "stats": [
+    {
+      "n": "8",
+      "l": "Weeks"
+    },
+    {
+      "n": "4–5",
+      "l": "Hours a week"
+    },
+    {
+      "n": "Free",
+      "l": "For Cohort 0"
+    },
+    {
+      "n": "1",
+      "l": "Credly-compatible badge"
+    }
+  ],
+  "overview": [
+    "Interviewers grade structure, trade-offs and communication, not memorized architectures. The Code is one method that works on any design prompt.",
+    "Each week: a short module, a lab that makes a trade-off visible, a live session, homework and a peer mock. You finish with a capstone and a badge."
+  ],
+  "joinUrl": "",
+  "calendar": {
+    "url": "https://luma.com/buccaneer?k=c",
+    "embed": "https://luma.com/embed/calendar/cal-4hKNshhPfUN7zmD/events",
+    "ics": "https://api.luma.com/ics/get?entity=calendar&id=cal-4hKNshhPfUN7zmD"
+  },
+  "facts": [
+    {
+      "k": "Cost",
+      "v": "Free for Cohort 0"
+    },
+    {
+      "k": "Registration",
+      "v": "Opens January 2027"
+    },
+    {
+      "k": "Starts",
+      "v": "February 2027, for 8 weeks"
+    },
+    {
+      "k": "Time",
+      "v": "4 to 5 hours a week"
+    },
+    {
+      "k": "Format",
+      "v": "Weekly live session, lab, homework and a peer mock"
+    },
+    {
+      "k": "Community",
+      "v": "A Slack community for your cohort"
+    },
+    {
+      "k": "You earn",
+      "v": "A Credly-compatible digital badge for the capstone and three peer reviews"
+    },
+    {
+      "k": "Level",
+      "v": "About a year of programming experience"
+    }
+  ],
+  "audience": {
+    "for": [
+      "You are preparing for system design interviews.",
+      "You are mid-level and want the structure that reads as senior.",
+      "You know the buzzwords but freeze when asked to explain a choice."
+    ],
+    "notFor": [
+      "You are brand new to programming.",
+      "You only want recorded lectures to watch alone (Expresscamp is upcoming).",
+      "You want a guaranteed job offer. We teach the skill and the performance, not the outcome."
+    ]
+  },
+  "prereqs": {
+    "required": [
+      "About a year of programming in any language",
+      "Comfort with the command line",
+      "Basic SQL",
+      "A laptop and an internet connection"
+    ],
+    "helpful": [
+      "You have built and deployed a simple CRUD app",
+      "Python (the labs are in Python and easy to read if you know another language)"
+    ],
+    "notRequired": [
+      "Any prior system design knowledge",
+      "A cloud account",
+      "Interview experience"
+    ]
+  },
+  "week": [
+    {
+      "t": "Read the module",
+      "d": "about 45 minutes"
+    },
+    {
+      "t": "Run the lab",
+      "d": "about 1 hour"
+    },
+    {
+      "t": "Join the live session",
+      "d": "60 minutes"
+    },
+    {
+      "t": "Hand in the homework",
+      "d": "about 45 minutes"
+    },
+    {
+      "t": "Do one peer mock",
+      "d": "about 45 minutes"
+    }
+  ],
+  "modes": {
+    "headers": [
+      "",
+      "Live cohort (main format)",
+      "Self-paced (possible, not the focus)"
+    ],
+    "rows": [
+      [
+        "Start",
+        "February 2027",
+        "Any time"
+      ],
+      [
+        "Cost",
+        "Free",
+        "Free"
+      ],
+      [
+        "Modules and labs",
+        "Yes",
+        "Yes, as they are published"
+      ],
+      [
+        "Weekly live session",
+        "Yes",
+        "No"
+      ],
+      [
+        "Peer mocks and feedback",
+        "Yes",
+        "No"
+      ],
+      [
+        "Slack community",
+        "Yes",
+        "No"
+      ],
+      [
+        "Digital badge",
+        "Yes",
+        "No"
+      ]
+    ],
+    "note": "\"Live cohort\" means a weekly live session on a set schedule. You still do the labs and homework on your own time."
+  },
+  "tracks": [
+    {
+      "name": "Zoomcamp",
+      "for": "Follow with peers. Weekly live session, homework, peer mocks and a capstone.",
+      "state": "open",
+      "status": "Open: Cohort 0, February 2027"
+    },
+    {
+      "name": "Expresscamp",
+      "for": "You already did your homework and want the best tips without starting from zero. A recorded short course.",
+      "state": "upcoming",
+      "status": "Upcoming"
+    },
+    {
+      "name": "1o1 coaching",
+      "for": "Private work on your specific area.",
+      "state": "upcoming",
+      "status": "Upcoming"
+    }
+  ],
+  "interestForm": {
+    "uid": "a4c7b581c0",
+    "src": "https://yokulguy.kit.com/a4c7b581c0/index.js"
+  }
+}

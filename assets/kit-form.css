@@ -1,0 +1,93 @@
+/* Kit form, styled to match the Buccaneer site (light, monospace, square, accent blue).
+   Works pasted into Kit's custom CSS box or loaded on the site after style.css.
+   Kit injects its own <style> inside the form, so every rule repeats the form's data-uid
+   and uses !important where Kit sets the same property. */
+
+form.formkit-form[data-uid="a4c7b581c0"] {
+  max-width: 420px;
+  margin: 0;
+  font-family: var(--mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace) !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] * {
+  font-family: inherit !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 !important;
+}
+
+/* Subscribe button: solid accent, square, uppercase, inverts on hover */
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  margin: 0 !important;
+  background: var(--accent, #1f5eff) !important;
+  color: #fff !important;
+  border: 1px solid var(--accent, #1f5eff) !important;
+  border-radius: 0 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  transition: background .15s, border-color .15s;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit > span {
+  padding: 14px 24px !important;
+  background: none !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit:hover,
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit:focus {
+  background: var(--fg, #0a0a0a) !important;
+  border-color: var(--fg, #0a0a0a) !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit:hover > span,
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit:focus > span {
+  background: none !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit:focus-visible {
+  outline: 2px solid var(--fg, #0a0a0a) !important;
+  outline-offset: 3px;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-submit[data-active] { cursor: progress; }
+
+/* Success and error messages */
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-alert {
+  margin: 12px 0 0 !important;
+  padding: 12px 14px !important;
+  background: #fff !important;
+  color: var(--fg, #0a0a0a) !important;
+  border: 1px solid var(--fg, #0a0a0a) !important;
+  border-radius: 0 !important;
+  font-size: 13px;
+  text-align: left !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-alert-success { border-left: 4px solid var(--accent, #1f5eff) !important; }
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-alert-error   { border-left: 4px solid #c8102e !important; }
+
+/* "Built with Kit" badge: keep it, make it quiet and left-aligned */
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-powered-by-convertkit-container { margin: 12px 0 0 !important; }
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-powered-by-convertkit {
+  margin: 0 !important;
+  opacity: .5 !important;
+  filter: grayscale(1);
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-powered-by-convertkit:hover { opacity: .9 !important; transform: none !important; }
+
+/* Fields (first name, last name, email): one gap, no extra margin */
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-field { margin: 0 !important; }
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-input {
+  width: 100% !important;
+  padding: 13px 14px !important;
+  background: #fff !important;
+  color: var(--fg, #0a0a0a) !important;
+  border: 1px solid var(--fg, #0a0a0a) !important;
+  border-radius: 0 !important;
+  font-size: 14px !important;
+}
+form.formkit-form[data-uid="a4c7b581c0"] .formkit-input:focus {
+  outline: 2px solid var(--accent, #1f5eff) !important;
+  outline-offset: 2px;
+}

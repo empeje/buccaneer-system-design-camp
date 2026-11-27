@@ -1,0 +1,106 @@
+{
+  "code": [
+    {
+      "n": 1,
+      "pirate": "Read the map",
+      "real": "Clarify requirements, scope and scale"
+    },
+    {
+      "n": 2,
+      "pirate": "Count the crew and cargo",
+      "real": "Estimate users, QPS and storage, then say what it means"
+    },
+    {
+      "n": 3,
+      "pirate": "Chart the route",
+      "real": "Data model and API"
+    },
+    {
+      "n": 4,
+      "pirate": "Build the ship",
+      "real": "Simplest architecture that meets the numbers"
+    },
+    {
+      "n": 5,
+      "pirate": "Reinforce the hull",
+      "real": "Deep dive on the riskiest part"
+    },
+    {
+      "n": 6,
+      "pirate": "Weather the storm",
+      "real": "Failures, bottlenecks and trade-offs"
+    }
+  ],
+  "modules": [
+    {
+      "slug": "00-the-code",
+      "week": "Week 1",
+      "title": "Before you set sail: The Code",
+      "outcome": "You can run any prompt through six steps and state scope and assumptions before you draw.",
+      "status": "available"
+    },
+    {
+      "slug": "01-limits-and-estimation",
+      "week": "Week 2",
+      "title": "The physical limits and estimation",
+      "outcome": "You can estimate load and storage in five minutes and say what it means for the design.",
+      "status": "available"
+    },
+    {
+      "slug": "02-data-and-api",
+      "week": "Week 3",
+      "title": "Chart the route: data and API",
+      "outcome": "You can choose a store from access patterns and design a paginated, idempotent API.",
+      "status": "soon"
+    },
+    {
+      "slug": "03-building-blocks",
+      "week": "Week 4",
+      "title": "Build the ship: building blocks",
+      "outcome": "You can justify each box by the problem it solves and the problem it creates.",
+      "status": "soon"
+    },
+    {
+      "slug": "04-tradeoffs-and-failures",
+      "week": "Week 5",
+      "title": "Weather the storm: trade-offs and failures",
+      "outcome": "You can say what breaks, what users see when it does, and how to keep retries and limits from making it worse.",
+      "status": "soon"
+    },
+    {
+      "slug": "05-voyage-1-deployment-pipeline",
+      "week": "Week 6",
+      "title": "Voyage 1: a deployment pipeline",
+      "outcome": "You can scope a queue-and-workers system and hold the design together as requirements change.",
+      "status": "soon"
+    },
+    {
+      "slug": "06-voyage-2-weather",
+      "week": "Week 6",
+      "title": "Voyage 2: Weather.com",
+      "outcome": "You can turn \"read-heavy\" into a cache or CDN decision, and separate reads from ingestion.",
+      "status": "soon"
+    },
+    {
+      "slug": "07-voyage-3-ai-content-pipeline",
+      "week": "Week 7",
+      "title": "Voyage 3: an AI content pipeline",
+      "outcome": "You can design a pipeline with an LLM in the middle, including evaluation, cost and rate limits.",
+      "status": "soon"
+    },
+    {
+      "slug": "08-performance",
+      "week": "Week 7",
+      "title": "The performance: communication and practice",
+      "outcome": "You can run a 45-minute round as a performance and score your own.",
+      "status": "soon"
+    },
+    {
+      "slug": "09-capstone",
+      "week": "Week 8",
+      "title": "Boarding practice: capstone and peer review",
+      "outcome": "You have a design doc, a working scaled-down build, a recorded walkthrough and three peer reviews.",
+      "status": "soon"
+    }
+  ]
+}

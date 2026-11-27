@@ -1,0 +1,6 @@
+# Local decision notes: never commit or publish
+NOTES.local.md
+*.local.md
+
+.DS_Store
+__pycache__/
